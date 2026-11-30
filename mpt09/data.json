@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "8c7b6742-611a-4572-9e64-e89acc00f24f",
-  "publishedAt": "2026-11-30T11:45:15.527Z",
+  "version": "af23b8b9-fec1-4ed9-843c-83204ec19706",
+  "publishedAt": "2026-11-30T12:41:40.225Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1356,6 +1356,41 @@
           "kind": "status",
           "at": "2026-11-30",
           "recordedAt": "2026-11-30T11:41:37.817Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-11-30",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 23,
+      "d": "SUR",
+      "t": "RPT",
+      "x": "Benchmark – Survey Control Point 20003105",
+      "o": "Eng. Mohammed Sheta",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "3c43e263-0760-42f9-b90f-a9862c38398c",
+      "history": [
+        {
+          "id": "52386aca-a4d6-45ae-91ac-1c0c4113326b",
+          "kind": "status",
+          "at": "2026-11-30",
+          "recordedAt": "2026-11-30T12:41:23.523Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Mohammed Sheta",
+          "action": "Created"
+        },
+        {
+          "id": "cbd5ff3b-a48d-4c56-9d84-b8adefefa7f7",
+          "kind": "status",
+          "at": "2026-11-30",
+          "recordedAt": "2026-11-30T12:41:29.648Z",
           "rev": "A",
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
