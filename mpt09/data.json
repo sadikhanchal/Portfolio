@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "55261031-c53f-4cf0-bcdc-50fe1d88b520",
-  "publishedAt": "2026-11-30T11:43:12.177Z",
+  "version": "8c7b6742-611a-4572-9e64-e89acc00f24f",
+  "publishedAt": "2026-11-30T11:45:15.527Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -861,8 +861,8 @@
       "t": "PRP",
       "x": "Project Layout Proposals",
       "o": "Al Badeel Design Consultant",
-      "r": "0A",
-      "s": "REQUESTED TO REVISE (INTERNAL)",
+      "r": "C",
+      "s": "SUBMITTED - WAITING RESPONSE",
       "id": "d8a3d137-5256-431f-bba4-d4610a5001a4",
       "history": [
         {
@@ -955,13 +955,23 @@
           "kind": "status",
           "at": "2026-11-26",
           "recordedAt": "2026-11-30T10:14:06.189Z",
-          "rev": "0A",
+          "rev": "C",
           "status": "REQUESTED TO REVISE (INTERNAL)",
           "who": "Al Badeel Design Consultant",
           "action": "Start revision"
+        },
+        {
+          "id": "bbf64bae-bbb3-4cfe-b128-bf618c0ff05c",
+          "kind": "status",
+          "at": "2026-11-30",
+          "recordedAt": "2026-11-30T11:45:15.518Z",
+          "rev": "C",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "REQUESTED TO REVISE (INTERNAL)"
         }
       ],
-      "submittedDate": "",
+      "submittedDate": "2026-11-30",
       "responseDate": "",
       "everSubmitted": true
     },
