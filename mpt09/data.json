@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "d0eb5866-f286-4070-b877-1781863f1d83",
-  "publishedAt": "2026-11-29T13:35:07.041Z",
+  "version": "55261031-c53f-4cf0-bcdc-50fe1d88b520",
+  "publishedAt": "2026-11-30T11:43:12.177Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -861,8 +861,8 @@
       "t": "PRP",
       "x": "Project Layout Proposals",
       "o": "Al Badeel Design Consultant",
-      "r": "B",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "r": "0A",
+      "s": "REQUESTED TO REVISE (INTERNAL)",
       "id": "d8a3d137-5256-431f-bba4-d4610a5001a4",
       "history": [
         {
@@ -939,9 +939,29 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "APPROVED FOR SUBMISSION"
+        },
+        {
+          "id": "a9336674-9d85-41ed-82a9-6588a29c6e5c",
+          "kind": "status",
+          "at": "2026-11-26",
+          "recordedAt": "2026-11-30T10:13:53.672Z",
+          "rev": "B",
+          "status": "CODE D - NO REVIEW REQUIRED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
+        },
+        {
+          "id": "52116d39-9415-41c9-a7ca-723177dbce53",
+          "kind": "status",
+          "at": "2026-11-26",
+          "recordedAt": "2026-11-30T10:14:06.189Z",
+          "rev": "0A",
+          "status": "REQUESTED TO REVISE (INTERNAL)",
+          "who": "Al Badeel Design Consultant",
+          "action": "Start revision"
         }
       ],
-      "submittedDate": "2026-11-23",
+      "submittedDate": "",
       "responseDate": "",
       "everSubmitted": true
     },
@@ -1300,6 +1320,41 @@
           "previousStatus": "PREPARING"
         }
       ]
+    },
+    {
+      "n": 22,
+      "d": "GEN",
+      "t": "PLN",
+      "x": "Inventory of Identified Items in Cold Storage Facility",
+      "o": "Eng. Muhammad Adil",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "2da862aa-6967-4153-8850-ec382417af25",
+      "history": [
+        {
+          "id": "a63a4f06-44e1-4bad-b801-e839b0d0f31c",
+          "kind": "status",
+          "at": "2026-11-30",
+          "recordedAt": "2026-11-30T11:41:29.345Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Adil",
+          "action": "Created"
+        },
+        {
+          "id": "88f8ab3f-d4b8-4fe1-8c1c-cca09e2919f6",
+          "kind": "status",
+          "at": "2026-11-30",
+          "recordedAt": "2026-11-30T11:41:37.817Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-11-30",
+      "responseDate": "",
+      "everSubmitted": true
     }
   ]
 }
