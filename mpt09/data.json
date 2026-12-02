@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "aea99e4b-5796-4fc8-8c52-7c7e54305c68",
-  "publishedAt": "2026-12-02T07:53:45.668Z",
+  "version": "d762ee50-1b8f-475f-aa37-0fb5696e3008",
+  "publishedAt": "2026-12-02T11:26:02.836Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -781,7 +781,7 @@
       "t": "PRP",
       "x": "Architectural Proposals",
       "o": "Al Badeel Design Consultant",
-      "r": "B",
+      "r": "C",
       "s": "SUBMITTED - WAITING RESPONSE",
       "id": "0a2dd8cf-1cf0-4111-8c64-6773ca3b811a",
       "history": [
@@ -859,9 +859,39 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "APPROVED FOR SUBMISSION"
+        },
+        {
+          "id": "690b85af-7928-4248-98c1-e542c83ff73c",
+          "kind": "status",
+          "at": "2026-11-25",
+          "recordedAt": "2026-12-02T10:58:36.719Z",
+          "rev": "B",
+          "status": "CODE B - APPROVED WITH COMMENTS",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
+        },
+        {
+          "id": "23dae07b-caa6-4635-aff6-988e5518fef0",
+          "kind": "status",
+          "at": "2026-11-25",
+          "recordedAt": "2026-12-02T11:24:37.571Z",
+          "rev": "C",
+          "status": "REQUESTED TO REVISE (INTERNAL)",
+          "who": "Al Badeel Design Consultant",
+          "action": "Start revision"
+        },
+        {
+          "id": "ce419f4f-b225-4f4e-a1c6-8a1f894c2f6f",
+          "kind": "status",
+          "at": "2026-12-02",
+          "recordedAt": "2026-12-02T11:24:44.259Z",
+          "rev": "C",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "REQUESTED TO REVISE (INTERNAL)"
         }
       ],
-      "submittedDate": "2026-11-23",
+      "submittedDate": "2026-12-02",
       "responseDate": "",
       "everSubmitted": true
     },
