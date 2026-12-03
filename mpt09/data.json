@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "fece68e2-cd2c-43dc-8e31-e0b7757fb8e6",
-  "publishedAt": "2026-12-02T12:19:31.395Z",
+  "version": "ea0f4546-fc77-474b-bb2f-ac87ad294f16",
+  "publishedAt": "2026-12-03T10:26:52.052Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -126,7 +126,7 @@
       "x": "Prequalification for Albadeel Engineering Consultancy",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "29c59778-487a-4fe7-84cf-2f2edfb9b715",
       "history": [
         {
@@ -189,10 +189,20 @@
             "submittedDate": "2026-11-19",
             "responseDate": ""
           }
+        },
+        {
+          "id": "19fcb916-4b9b-4736-9d20-43d67287982f",
+          "kind": "status",
+          "at": "2026-12-03",
+          "recordedAt": "2026-12-03T10:21:42.124Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-11-19",
-      "responseDate": "",
+      "responseDate": "2026-12-03",
       "everSubmitted": true
     },
     {
@@ -357,7 +367,7 @@
       "x": "Organization Chart",
       "o": "Technical Office",
       "r": "B",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "bdd6b96e-aee9-4c36-915c-81f19730c1fa",
       "history": [
         {
@@ -424,10 +434,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "REQUESTED TO REVISE (INTERNAL)"
+        },
+        {
+          "id": "363b658f-1eaf-43c9-932e-811190794809",
+          "kind": "status",
+          "at": "2026-12-03",
+          "recordedAt": "2026-12-03T10:21:50.264Z",
+          "rev": "B",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-11-26",
-      "responseDate": "",
+      "responseDate": "2026-12-03",
       "everSubmitted": true
     },
     {
