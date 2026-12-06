@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "332efe84-61ad-4cb5-a187-cf0f56812828",
-  "publishedAt": "2026-12-06T06:18:11.193Z",
+  "version": "d9e0d657-9bd3-4c02-81af-6b789d3b246c",
+  "publishedAt": "2026-12-06T06:27:59.109Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -717,7 +717,7 @@
       "x": "RFI for fuel tank wall construction",
       "o": "Eng. Muhammad Adil",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "3bbe95f0-47db-47e5-9a3e-f7fa78daa458",
       "history": [
         {
@@ -739,10 +739,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "09132d96-6e8b-4c5c-b69a-188add458479",
+          "kind": "status",
+          "at": "2026-11-25",
+          "recordedAt": "2026-12-06T06:27:53.498Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-11-22",
-      "responseDate": "",
+      "responseDate": "2026-11-25",
       "everSubmitted": true
     },
     {
