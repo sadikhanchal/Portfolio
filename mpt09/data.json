@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "ea0f4546-fc77-474b-bb2f-ac87ad294f16",
-  "publishedAt": "2026-12-03T10:26:52.052Z",
+  "version": "332efe84-61ad-4cb5-a187-cf0f56812828",
+  "publishedAt": "2026-12-06T06:18:11.193Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1478,7 +1478,7 @@
       "x": "Prequalification  for Technical Advance Execution CO. LTD. (TAECO STEEL)",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "4cf24277-5e4b-455c-9acc-b73319b13fe5",
       "history": [
         {
@@ -1500,10 +1500,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "8587a5dc-3006-4b43-85cc-3c4e3a644a25",
+          "kind": "status",
+          "at": "2026-12-06",
+          "recordedAt": "2026-12-06T06:18:06.060Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-02",
-      "responseDate": "",
+      "responseDate": "2026-12-06",
       "everSubmitted": true
     }
   ]
