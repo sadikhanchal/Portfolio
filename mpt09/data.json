@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "d9e0d657-9bd3-4c02-81af-6b789d3b246c",
-  "publishedAt": "2026-12-06T06:27:59.109Z",
+  "version": "9382f3fd-86d3-4eb9-b308-e7c756386284",
+  "publishedAt": "2026-12-09T06:54:27.065Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -762,7 +762,7 @@
       "x": "Proposed project sign board",
       "o": "Technical Office",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "CODE D - NO REVIEW REQUIRED",
       "id": "8a47956f-340c-457f-843a-e71d89ba253e",
       "history": [
         {
@@ -799,10 +799,20 @@
             "submittedDate": "2026-11-19",
             "responseDate": ""
           }
+        },
+        {
+          "id": "4d415f28-d0e5-406e-813c-fea3ce140cee",
+          "kind": "status",
+          "at": "2026-12-09",
+          "recordedAt": "2026-12-09T06:53:28.161Z",
+          "rev": "A",
+          "status": "CODE D - NO REVIEW REQUIRED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-11-19",
-      "responseDate": "",
+      "responseDate": "2026-12-09",
       "everSubmitted": true
     },
     {
@@ -812,7 +822,7 @@
       "x": "Architectural Proposals",
       "o": "Al Badeel Design Consultant",
       "r": "C",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "CODE D - NO REVIEW REQUIRED",
       "id": "0a2dd8cf-1cf0-4111-8c64-6773ca3b811a",
       "history": [
         {
@@ -919,10 +929,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "REQUESTED TO REVISE (INTERNAL)"
+        },
+        {
+          "id": "bbd873e1-61b5-4b44-82da-2bf67f7123df",
+          "kind": "status",
+          "at": "2026-12-09",
+          "recordedAt": "2026-12-09T06:53:39.880Z",
+          "rev": "C",
+          "status": "CODE D - NO REVIEW REQUIRED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-02",
-      "responseDate": "",
+      "responseDate": "2026-12-09",
       "everSubmitted": true
     },
     {
@@ -1062,7 +1082,7 @@
       "x": "Existing ground survey levels",
       "o": "Al Badeel Design Consultant",
       "r": "B",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "CODE D - NO REVIEW REQUIRED",
       "id": "232153f7-9c19-4404-9c20-90402d8ae822",
       "history": [
         {
@@ -1139,10 +1159,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "APPROVED FOR SUBMISSION"
+        },
+        {
+          "id": "87ef5f41-a92f-4904-9d3c-9f9a1b0736b2",
+          "kind": "status",
+          "at": "2026-12-09",
+          "recordedAt": "2026-12-09T06:53:52.371Z",
+          "rev": "B",
+          "status": "CODE D - NO REVIEW REQUIRED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-11-23",
-      "responseDate": "",
+      "responseDate": "2026-12-09",
       "everSubmitted": true
     },
     {
@@ -1418,7 +1448,7 @@
       "x": "Inventory of Identified Items in Cold Storage Facility",
       "o": "Eng. Muhammad Adil",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "CODE D - NO REVIEW REQUIRED",
       "id": "2da862aa-6967-4153-8850-ec382417af25",
       "history": [
         {
@@ -1440,10 +1470,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "cb2870b6-0a02-4f45-9cce-c6bc33f6bc64",
+          "kind": "status",
+          "at": "2026-12-09",
+          "recordedAt": "2026-12-09T06:53:59.658Z",
+          "rev": "A",
+          "status": "CODE D - NO REVIEW REQUIRED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-11-30",
-      "responseDate": "",
+      "responseDate": "2026-12-09",
       "everSubmitted": true
     },
     {
@@ -1453,7 +1493,7 @@
       "x": "Benchmark – Survey Control Point 20003105",
       "o": "Eng. Mohammed Sheta",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "CODE D - NO REVIEW REQUIRED",
       "id": "3c43e263-0760-42f9-b90f-a9862c38398c",
       "history": [
         {
@@ -1475,10 +1515,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "08314b05-2416-46fd-ab7c-17af6feac6d2",
+          "kind": "status",
+          "at": "2026-12-09",
+          "recordedAt": "2026-12-09T06:54:06.496Z",
+          "rev": "A",
+          "status": "CODE D - NO REVIEW REQUIRED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-11-30",
-      "responseDate": "",
+      "responseDate": "2026-12-09",
       "everSubmitted": true
     },
     {
