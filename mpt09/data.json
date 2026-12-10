@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "b73bb40b-0033-414b-bda4-e9911aba8ca9",
-  "publishedAt": "2026-12-09T08:16:30.113Z",
+  "version": "58c04d67-62fc-4a37-ae3d-16eb3958ab7c",
+  "publishedAt": "2026-12-10T08:39:05.282Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -456,8 +456,8 @@
       "t": "PLN",
       "x": "Quality Management Plan",
       "o": "Eng. Muhammad Saud",
-      "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "r": "B",
+      "s": "REQUESTED TO REVISE (INTERNAL)",
       "id": "2ec9a1d3-274e-4583-8b53-15b7e6f74631",
       "history": [
         {
@@ -494,9 +494,29 @@
             "submittedDate": "2026-11-19",
             "responseDate": ""
           }
+        },
+        {
+          "id": "edbe62dd-277d-4701-b26d-0691a7d7752e",
+          "kind": "status",
+          "at": "2026-12-09",
+          "recordedAt": "2026-12-10T06:23:43.303Z",
+          "rev": "A",
+          "status": "CODE B - APPROVED WITH COMMENTS",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
+        },
+        {
+          "id": "71e19446-8137-4498-a903-a57da29d1292",
+          "kind": "status",
+          "at": "2026-12-10",
+          "recordedAt": "2026-12-10T08:37:59.982Z",
+          "rev": "B",
+          "status": "REQUESTED TO REVISE (INTERNAL)",
+          "who": "Eng. Muhammad Saud",
+          "action": "Start revision"
         }
       ],
-      "submittedDate": "2026-11-19",
+      "submittedDate": "",
       "responseDate": "",
       "everSubmitted": true
     },
@@ -1271,8 +1291,8 @@
       "t": "MST",
       "x": "Method of statement for cold storage demolition",
       "o": "Eng. Muhammad Saud",
-      "r": "A",
-      "s": "CODE B - APPROVED WITH COMMENTS",
+      "r": "B",
+      "s": "REQUESTED TO REVISE (INTERNAL)",
       "id": "4571b070-d069-4293-b090-6664eae9f349",
       "history": [
         {
@@ -1340,10 +1360,20 @@
           "status": "CODE B - APPROVED WITH COMMENTS",
           "who": "DC",
           "previousStatus": "SUBMITTED - WAITING RESPONSE"
+        },
+        {
+          "id": "a1bbe803-5de2-4292-9194-241aa3abaa2e",
+          "kind": "status",
+          "at": "2026-11-26",
+          "recordedAt": "2026-12-10T08:38:37.682Z",
+          "rev": "B",
+          "status": "REQUESTED TO REVISE (INTERNAL)",
+          "who": "Eng. Muhammad Saud",
+          "action": "Start revision"
         }
       ],
-      "submittedDate": "2026-11-22",
-      "responseDate": "2026-11-23",
+      "submittedDate": "",
+      "responseDate": "",
       "everSubmitted": true
     },
     {
