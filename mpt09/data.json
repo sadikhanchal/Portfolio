@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "e2b115db-a554-4203-9e57-7297859112c6",
-  "publishedAt": "2026-12-17T07:33:39.796Z",
+  "version": "be42d822-72f3-4f9e-8fed-0cdda97d9199",
+  "publishedAt": "2026-12-17T08:43:22.905Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -457,7 +457,7 @@
       "x": "Quality Management Plan",
       "o": "Eng. Muhammad Saud",
       "r": "B",
-      "s": "REQUESTED TO REVISE (INTERNAL)",
+      "s": "SUBMITTED - WAITING RESPONSE",
       "id": "2ec9a1d3-274e-4583-8b53-15b7e6f74631",
       "history": [
         {
@@ -514,9 +514,19 @@
           "status": "REQUESTED TO REVISE (INTERNAL)",
           "who": "Eng. Muhammad Saud",
           "action": "Start revision"
+        },
+        {
+          "id": "1f331c68-8f42-4fac-bfd0-55cddce5e597",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T08:43:18.921Z",
+          "rev": "B",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "REQUESTED TO REVISE (INTERNAL)"
         }
       ],
-      "submittedDate": "",
+      "submittedDate": "2026-12-17",
       "responseDate": "",
       "everSubmitted": true
     },
