@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "aca1364d-cb60-4f53-a962-8a068d69a64a",
-  "publishedAt": "2026-12-13T06:21:12.730Z",
+  "version": "2e9e6369-14fe-4771-a09b-7792e181c91d",
+  "publishedAt": "2026-12-17T07:13:03.340Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1673,6 +1673,111 @@
         }
       ],
       "submittedDate": "2026-12-13",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 27,
+      "d": "ELE",
+      "t": "PQD",
+      "x": "Prequalification for Red Sea Cables",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "2908652f-74a1-487d-88da-7508f2a5c663",
+      "history": [
+        {
+          "id": "efd0eaff-4f82-4a45-a53e-1576be6890b0",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T07:12:18.072Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "f4cea9a4-8224-41e9-b900-b73cfb4b2610",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T07:12:24.421Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-17",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 28,
+      "d": "CIV",
+      "t": "PQD",
+      "x": "Prequalification for Abdulhadi H. Taher & Partners Co.Ltd. (Cic) for Construction Chemicals",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "91e4e501-c5da-4c6d-adf1-4f5ee51afa4a",
+      "history": [
+        {
+          "id": "d025157b-6f78-4b4f-8ee1-8b6acd0040f6",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T07:12:40.783Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "96af4e0b-ad49-49e8-9ef9-f3cc130b2581",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T07:12:45.737Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-17",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 29,
+      "d": "ELE",
+      "t": "PQD",
+      "x": "Prequalification for Desert Machinery Factory for Generators",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "f5ebfe54-b737-479c-9414-af8736c3c8f4",
+      "history": [
+        {
+          "id": "9b47f13d-ee07-4273-876c-7aee31e1b899",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T07:12:57.353Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "fdbf5bd8-6f32-4ddf-b5f6-ba2cea07e17e",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T07:13:01.353Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-17",
       "responseDate": "",
       "everSubmitted": true
     }
