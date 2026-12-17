@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "2e9e6369-14fe-4771-a09b-7792e181c91d",
-  "publishedAt": "2026-12-17T07:13:03.340Z",
+  "version": "e2b115db-a554-4203-9e57-7297859112c6",
+  "publishedAt": "2026-12-17T07:33:39.796Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1771,6 +1771,41 @@
           "kind": "status",
           "at": "2026-12-17",
           "recordedAt": "2026-12-17T07:13:01.353Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-17",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 30,
+      "d": "ELE",
+      "t": "PQD",
+      "x": "Prequalification for Al-Khereiji Showrooms Co. for Electrical Products",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "ea28a44a-2261-420d-90fa-eae65c31d838",
+      "history": [
+        {
+          "id": "d1899617-1c00-44b7-a1df-64dd1563428a",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T07:33:32.309Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "06e283a0-f887-4f06-a9c3-436d30d0ce72",
+          "kind": "status",
+          "at": "2026-12-17",
+          "recordedAt": "2026-12-17T07:33:36.495Z",
           "rev": "A",
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
