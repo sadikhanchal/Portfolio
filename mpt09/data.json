@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "b793a447-ed7d-4405-b75c-4c7185aef450",
-  "publishedAt": "2026-12-19T09:49:58.994Z",
+  "version": "9ae7ccdd-ebb9-4b2c-9a14-4f538df4ddeb",
+  "publishedAt": "2026-12-19T13:14:18.803Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -2026,6 +2026,41 @@
           "kind": "status",
           "at": "2026-12-19",
           "recordedAt": "2026-12-19T09:49:29.290Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-19",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 37,
+      "d": "CIV",
+      "t": "PQD",
+      "x": "Prequalification WAMCO for Construction materials",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "db24b854-95c5-4941-ada0-399bd999e27c",
+      "history": [
+        {
+          "id": "1ed554e3-b4b9-4b1d-98f5-ac2eb6a610c4",
+          "kind": "status",
+          "at": "2026-12-19",
+          "recordedAt": "2026-12-19T13:14:08.800Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "0712a002-c41e-4732-ae59-5b9209244659",
+          "kind": "status",
+          "at": "2026-12-19",
+          "recordedAt": "2026-12-19T13:14:14.443Z",
           "rev": "A",
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
