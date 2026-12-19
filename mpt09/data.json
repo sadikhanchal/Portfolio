@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "ab63cade-779d-45ed-8373-6039b6ad135c",
-  "publishedAt": "2026-12-17T14:16:07.662Z",
+  "version": "b793a447-ed7d-4405-b75c-4c7185aef450",
+  "publishedAt": "2026-12-19T09:49:58.994Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1928,6 +1928,111 @@
         }
       ],
       "submittedDate": "2026-12-17",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 34,
+      "d": "STR",
+      "t": "PQD",
+      "x": "Prequalification Salaba Energy Company for Fasteners",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "42b02b09-96ed-4d90-9f22-25f5602eabda",
+      "history": [
+        {
+          "id": "f3fb4cf2-10fe-4f01-baae-5cda4cf6db21",
+          "kind": "status",
+          "at": "2026-12-19",
+          "recordedAt": "2026-12-19T09:48:55.673Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "ecc50c63-ee80-4ece-bd8b-b6984270e0b7",
+          "kind": "status",
+          "at": "2026-12-19",
+          "recordedAt": "2026-12-19T09:49:21.919Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-19",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 35,
+      "d": "ARC",
+      "t": "PQD",
+      "x": "Prequalification Saudi Ceramics",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "6068bdd9-4284-411b-b0ab-ea7018e33683",
+      "history": [
+        {
+          "id": "1f26d5d3-b01e-4fdb-8212-f512fd3384fd",
+          "kind": "status",
+          "at": "2026-12-19",
+          "recordedAt": "2026-12-19T09:49:08.563Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "8a995209-c198-4f4c-b709-3ea0336473fa",
+          "kind": "status",
+          "at": "2026-12-19",
+          "recordedAt": "2026-12-19T09:49:25.869Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-19",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 36,
+      "d": "CIV",
+      "t": "PQD",
+      "x": "Prequalification Al Wadi Al Akhdar for Paving tiles, Curbstones & Concrete Blocks",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "4e772989-5f8b-433d-947f-fabdfd0fbabf",
+      "history": [
+        {
+          "id": "3c03cd3f-4a8c-417c-b435-b7cd2600ef64",
+          "kind": "status",
+          "at": "2026-12-19",
+          "recordedAt": "2026-12-19T09:49:17.468Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "f9df1587-fa99-4005-a36e-707520cdc122",
+          "kind": "status",
+          "at": "2026-12-19",
+          "recordedAt": "2026-12-19T09:49:29.290Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-19",
       "responseDate": "",
       "everSubmitted": true
     }
