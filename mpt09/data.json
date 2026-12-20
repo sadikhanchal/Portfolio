@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "9ae7ccdd-ebb9-4b2c-9a14-4f538df4ddeb",
-  "publishedAt": "2026-12-19T13:14:18.803Z",
+  "version": "bc0194d0-7d97-4940-a477-4fb95d690f57",
+  "publishedAt": "2026-12-20T08:41:19.014Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -2068,6 +2068,111 @@
         }
       ],
       "submittedDate": "2026-12-19",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 38,
+      "d": "HVC",
+      "t": "PQD",
+      "x": "Prequalification Sana Alrayadiyah Company for HVAC / Ventilation Fans",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "e800c7ac-a379-4848-a130-1e36a454b615",
+      "history": [
+        {
+          "id": "b3e22d89-9a33-4311-8fb6-06517bc06583",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T08:40:40.359Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "968fef87-844b-4a1b-a4c0-198fa0255386",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T08:41:07.837Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-20",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 39,
+      "d": "ARC",
+      "t": "PQD",
+      "x": "Prequalification Shades System Contracting Company for Parking Sun Shade",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "54324d28-c8ad-4b3e-a5bf-8e0876f4a221",
+      "history": [
+        {
+          "id": "221cf07b-5389-4970-8068-ee4ab12b555f",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T08:40:49.837Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "ea2d1305-f269-45f7-867a-b56cf274b6a0",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T08:41:11.829Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-20",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 40,
+      "d": "PLB",
+      "t": "PQD",
+      "x": "Prequalification Neproplast KSA - National Marketing Est.Co.Ltd for HDPE, UPVC, PVC, PPR Pipes & Fittings",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "9bdbc747-7612-4903-b132-6979f0cc99c6",
+      "history": [
+        {
+          "id": "bc45340b-5fff-4273-8605-0d7cb07c7640",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T08:41:01.765Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "23964722-46a6-4563-8998-ed5ff24e6ed2",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T08:41:15.118Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-20",
       "responseDate": "",
       "everSubmitted": true
     }
