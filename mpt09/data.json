@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "8c307e80-c5de-4b70-b828-c9df66f5a98b",
-  "publishedAt": "2026-12-20T11:34:18.897Z",
+  "version": "f0308f13-1ca8-49cc-823f-a0eeddc56dff",
+  "publishedAt": "2026-12-20T13:17:41.070Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -2176,6 +2176,41 @@
           "kind": "status",
           "at": "2026-12-20",
           "recordedAt": "2026-12-20T08:41:15.118Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-20",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 41,
+      "d": "FPR",
+      "t": "PQD",
+      "x": "Prequalification National Fire Fighting Manufacturing Company (Naffco Ksa)",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "aaf6ae28-a96e-4cc7-ab99-cdd203861221",
+      "history": [
+        {
+          "id": "18832811-cb28-4c4c-8722-23aa08dac1cc",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T13:17:33.439Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "911aee23-67ba-4582-993f-94e9fd0a92f1",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T13:17:38.383Z",
           "rev": "A",
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
