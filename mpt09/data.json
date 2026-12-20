@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "bc0194d0-7d97-4940-a477-4fb95d690f57",
-  "publishedAt": "2026-12-20T08:41:19.014Z",
+  "version": "8c307e80-c5de-4b70-b828-c9df66f5a98b",
+  "publishedAt": "2026-12-20T11:34:18.897Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1623,7 +1623,7 @@
       "x": "Architectural Drawings",
       "o": "Al Badeel Design Consultant",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "CODE C - REVISE & RESUBMIT",
       "id": "09028302-45d7-4f36-bb8c-f56c52d998f8",
       "history": [
         {
@@ -1645,10 +1645,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "d4ef7738-86b1-4b94-919a-fe0f799d58b6",
+          "kind": "status",
+          "at": "2026-12-20",
+          "recordedAt": "2026-12-20T11:34:14.513Z",
+          "rev": "A",
+          "status": "CODE C - REVISE & RESUBMIT",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-09",
-      "responseDate": "",
+      "responseDate": "2026-12-20",
       "everSubmitted": true
     },
     {
