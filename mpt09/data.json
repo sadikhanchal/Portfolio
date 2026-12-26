@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "445ec488-5324-4e19-9bc9-c4b9e5362700",
-  "publishedAt": "2026-12-24T10:53:20.482Z",
+  "version": "2b83a90b-2ba0-420a-b8db-4dd356bd3b21",
+  "publishedAt": "2026-12-26T12:42:44.598Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1302,7 +1302,7 @@
       "x": "Method of statement for cold storage demolition",
       "o": "Eng. Muhammad Saud",
       "r": "B",
-      "s": "REQUESTED TO REVISE (INTERNAL)",
+      "s": "SUBMITTED - WAITING RESPONSE",
       "id": "4571b070-d069-4293-b090-6664eae9f349",
       "history": [
         {
@@ -1380,9 +1380,19 @@
           "status": "REQUESTED TO REVISE (INTERNAL)",
           "who": "Eng. Muhammad Saud",
           "action": "Start revision"
+        },
+        {
+          "id": "0636ae84-8298-4a73-87a1-0c0ec52391a7",
+          "kind": "status",
+          "at": "2026-12-26",
+          "recordedAt": "2026-12-26T12:42:40.603Z",
+          "rev": "B",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "REQUESTED TO REVISE (INTERNAL)"
         }
       ],
-      "submittedDate": "",
+      "submittedDate": "2026-12-26",
       "responseDate": "",
       "everSubmitted": true
     },
