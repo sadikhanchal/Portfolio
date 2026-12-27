@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "c668c00f-7931-4e56-ad6c-e8a5c6e4ea27",
-  "publishedAt": "2026-12-27T10:35:25.745Z",
+  "version": "01a2e308-d86c-4d04-bade-75432abd53a7",
+  "publishedAt": "2026-12-27T11:30:09.165Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1863,7 +1863,7 @@
       "x": "Material Submittal Concrete Mix Design C20-OPC",
       "o": "Eng. Mohammed Sheta",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "e1e8e0a0-a3d9-4e24-bd54-0e9688800e78",
       "history": [
         {
@@ -1885,10 +1885,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "c23d9897-2c18-4836-a49c-e6be63da7eea",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T11:22:01.549Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-17",
-      "responseDate": "",
+      "responseDate": "2026-12-27",
       "everSubmitted": true
     },
     {
@@ -1898,7 +1908,7 @@
       "x": "Material Submittal Concrete Mix Design C30-OPC",
       "o": "Eng. Mohammed Sheta",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "5b9b7a50-11f4-4582-846e-1d4887fa2529",
       "history": [
         {
@@ -1920,10 +1930,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "9d3e3e04-86dc-42db-841e-6ca32f249c38",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T10:56:03.566Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-17",
-      "responseDate": "",
+      "responseDate": "2026-12-27",
       "everSubmitted": true
     },
     {
@@ -1933,7 +1953,7 @@
       "x": "Material Submittal Concrete Mix Design C30-SRC",
       "o": "Eng. Mohammed Sheta",
       "r": "A",
-      "s": "COMPLETED",
+      "s": "CODE C - REVISE & RESUBMIT",
       "id": "9eabdfd8-75b4-4679-bee5-d18edb6f59a2",
       "history": [
         {
@@ -1965,6 +1985,16 @@
           "status": "COMPLETED",
           "who": "DC",
           "previousStatus": "SUBMITTED - WAITING RESPONSE"
+        },
+        {
+          "id": "ef1d09fc-8246-4fc1-a811-05fd38d93a5e",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T10:54:09.836Z",
+          "rev": "A",
+          "status": "CODE C - REVISE & RESUBMIT",
+          "who": "DC",
+          "previousStatus": "COMPLETED"
         }
       ],
       "submittedDate": "2026-12-17",
