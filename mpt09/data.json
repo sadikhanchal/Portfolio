@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "2b83a90b-2ba0-420a-b8db-4dd356bd3b21",
-  "publishedAt": "2026-12-26T12:42:44.598Z",
+  "version": "74b241a9-4819-48aa-9d8f-f9f9b4636bd0",
+  "publishedAt": "2026-12-27T10:22:27.765Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -1933,7 +1933,7 @@
       "x": "Material Submittal Concrete Mix Design C30-SRC",
       "o": "Eng. Mohammed Sheta",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "9eabdfd8-75b4-4679-bee5-d18edb6f59a2",
       "history": [
         {
@@ -1955,10 +1955,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "58cc2082-cc36-43cc-8d71-c71d89242e57",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T10:21:48.852Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-17",
-      "responseDate": "",
+      "responseDate": "2026-12-27",
       "everSubmitted": true
     },
     {
@@ -2003,7 +2013,7 @@
       "x": "Prequalification Saudi Ceramics",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "6068bdd9-4284-411b-b0ab-ea7018e33683",
       "history": [
         {
@@ -2025,10 +2035,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "ccffc649-4d40-4ee7-8101-d2fbd1fb0476",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T10:22:01.086Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-19",
-      "responseDate": "",
+      "responseDate": "2026-12-27",
       "everSubmitted": true
     },
     {
@@ -2038,7 +2058,7 @@
       "x": "Prequalification Al Wadi Al Akhdar for Paving tiles, Curbstones & Concrete Blocks",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "4e772989-5f8b-433d-947f-fabdfd0fbabf",
       "history": [
         {
@@ -2060,10 +2080,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "a0afc3e5-f7a3-43f4-a85c-101d9feafad5",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T10:22:05.412Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-19",
-      "responseDate": "",
+      "responseDate": "2026-12-27",
       "everSubmitted": true
     },
     {
@@ -2073,7 +2103,7 @@
       "x": "Prequalification WAMCO for Construction materials",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "db24b854-95c5-4941-ada0-399bd999e27c",
       "history": [
         {
@@ -2095,10 +2125,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "5c2029d0-99aa-45fc-9ddb-261a0a1116a6",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T10:22:09.596Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-19",
-      "responseDate": "",
+      "responseDate": "2026-12-27",
       "everSubmitted": true
     },
     {
@@ -2143,7 +2183,7 @@
       "x": "Prequalification Shades System Contracting Company for Parking Sun Shade",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "54324d28-c8ad-4b3e-a5bf-8e0876f4a221",
       "history": [
         {
@@ -2165,10 +2205,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "cb61be8e-424e-4cdf-bfa6-ec337fcc35bc",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T10:22:18.800Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-20",
-      "responseDate": "",
+      "responseDate": "2026-12-27",
       "everSubmitted": true
     },
     {
