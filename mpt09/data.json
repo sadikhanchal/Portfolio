@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "01a2e308-d86c-4d04-bade-75432abd53a7",
-  "publishedAt": "2026-12-27T11:30:09.165Z",
+  "version": "0b3401af-9f15-4af3-b16b-d1232f6c8fcf",
+  "publishedAt": "2026-12-27T13:22:06.182Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -2210,7 +2210,7 @@
       "n": 39,
       "d": "ARC",
       "t": "PQD",
-      "x": "Prequalification Shades System Contracting Company for Parking Sun Shade",
+      "x": "Prequalification Shades System (FLEZCO) Contracting Company for Parking Sun Shade",
       "o": "Eng. Muhammad Saud",
       "r": "A",
       "s": "COMPLETED",
@@ -2245,6 +2245,32 @@
           "status": "COMPLETED",
           "who": "DC",
           "previousStatus": "SUBMITTED - WAITING RESPONSE"
+        },
+        {
+          "id": "8e44a3e8-f268-4b02-912a-f3bb32078a00",
+          "kind": "edit",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T11:36:49.420Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "reason": "Adding FLEZCO in Company Name",
+          "before": {
+            "x": "Prequalification Shades System Contracting Company for Parking Sun Shade",
+            "o": "Eng. Muhammad Saud",
+            "d": "ARC",
+            "t": "PQD",
+            "submittedDate": "2026-12-20",
+            "responseDate": "2026-12-27"
+          },
+          "after": {
+            "x": "Prequalification Shades System (FLEZCO) Contracting Company for Parking Sun Shade",
+            "o": "Eng. Muhammad Saud",
+            "d": "ARC",
+            "t": "PQD",
+            "submittedDate": "2026-12-20",
+            "responseDate": "2026-12-27"
+          }
         }
       ],
       "submittedDate": "2026-12-20",
@@ -2416,6 +2442,41 @@
           "kind": "status",
           "at": "2026-12-27",
           "recordedAt": "2026-12-27T10:35:23.605Z",
+          "rev": "A",
+          "status": "SUBMITTED - WAITING RESPONSE",
+          "who": "Haskoning",
+          "previousStatus": "PREPARING"
+        }
+      ],
+      "submittedDate": "2026-12-27",
+      "responseDate": "",
+      "everSubmitted": true
+    },
+    {
+      "n": 45,
+      "d": "CIV",
+      "t": "MAT",
+      "x": "Material submittal for Reinforcement Steel Dia (10, 12, 14, 16, & 20mm)",
+      "o": "Eng. Muhammad Saud",
+      "r": "A",
+      "s": "SUBMITTED - WAITING RESPONSE",
+      "id": "5febf578-ed45-4600-a45d-6369a75fad92",
+      "history": [
+        {
+          "id": "287629b8-6384-43ac-8e76-228b00e87132",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T13:21:56.915Z",
+          "rev": "A",
+          "status": "PREPARING",
+          "who": "Eng. Muhammad Saud",
+          "action": "Created"
+        },
+        {
+          "id": "62829a3e-873a-4064-816a-6425d8c4ca3c",
+          "kind": "status",
+          "at": "2026-12-27",
+          "recordedAt": "2026-12-27T13:22:03.902Z",
           "rev": "A",
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
