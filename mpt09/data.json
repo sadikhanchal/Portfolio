@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "8f90a791-3d8d-4e20-956d-eade21d2390c",
-  "publishedAt": "2026-12-30T09:28:21.461Z",
+  "version": "a07c0115-b149-40a3-a3db-e1a6415fec9e",
+  "publishedAt": "2026-12-30T13:23:14.313Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -2444,7 +2444,7 @@
       "x": "Prequalification Sekizli Machine & Crane Co. for Overhead Crane",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "CODE B - APPROVED WITH COMMENTS",
       "id": "4b34395e-c821-4e17-870b-211c3a8530a0",
       "history": [
         {
@@ -2466,10 +2466,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "ddd8911f-d34d-487c-9980-5f817dbd3feb",
+          "kind": "status",
+          "at": "2026-12-30",
+          "recordedAt": "2026-12-30T13:23:12.222Z",
+          "rev": "A",
+          "status": "CODE B - APPROVED WITH COMMENTS",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-27",
-      "responseDate": "",
+      "responseDate": "2026-12-30",
       "everSubmitted": true
     },
     {
