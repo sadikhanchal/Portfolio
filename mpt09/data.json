@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "da0b4dc1-a47b-4171-b730-1386b08aca0c",
-  "publishedAt": "2026-12-31T11:20:54.362Z",
+  "version": "35310448-33f9-4abb-b15c-bcfd9aa13332",
+  "publishedAt": "2026-12-31T12:04:31.209Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -2334,7 +2334,7 @@
       "x": "Prequalification Neproplast KSA - National Marketing Est.Co.Ltd for HDPE, UPVC, PVC, PPR Pipes & Fittings",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "COMPLETED",
       "id": "9bdbc747-7612-4903-b132-6979f0cc99c6",
       "history": [
         {
@@ -2356,10 +2356,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "9379bd80-417b-4df1-9507-aeb982f0d485",
+          "kind": "status",
+          "at": "2026-12-31",
+          "recordedAt": "2026-12-31T12:04:29.292Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-20",
-      "responseDate": "",
+      "responseDate": "2026-12-31",
       "everSubmitted": true
     },
     {
