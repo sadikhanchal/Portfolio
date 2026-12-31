@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "MPT09",
-  "version": "1d6e2c41-844a-4a07-96d2-faa46480603f",
-  "publishedAt": "2026-12-31T07:52:25.432Z",
+  "version": "da0b4dc1-a47b-4171-b730-1386b08aca0c",
+  "publishedAt": "2026-12-31T11:20:54.362Z",
   "calendar": {
     "excludedWeekdays": [
       5
@@ -2369,7 +2369,7 @@
       "x": "Prequalification National Fire Fighting Manufacturing Company (Naffco Ksa)",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "SUBMITTED - WAITING RESPONSE",
+      "s": "CODE C - REVISE & RESUBMIT",
       "id": "aaf6ae28-a96e-4cc7-ab99-cdd203861221",
       "history": [
         {
@@ -2391,10 +2391,20 @@
           "status": "SUBMITTED - WAITING RESPONSE",
           "who": "Haskoning",
           "previousStatus": "PREPARING"
+        },
+        {
+          "id": "fd09ad13-b07f-4f8a-9b3a-0eed16105d4e",
+          "kind": "status",
+          "at": "2026-12-31",
+          "recordedAt": "2026-12-31T11:20:49.376Z",
+          "rev": "A",
+          "status": "CODE C - REVISE & RESUBMIT",
+          "who": "DC",
+          "previousStatus": "SUBMITTED - WAITING RESPONSE"
         }
       ],
       "submittedDate": "2026-12-20",
-      "responseDate": "",
+      "responseDate": "2026-12-31",
       "everSubmitted": true
     },
     {
@@ -2474,7 +2484,7 @@
       "x": "Prequalification Sekizli Machine & Crane Co. for Overhead Crane",
       "o": "Eng. Muhammad Saud",
       "r": "A",
-      "s": "CODE B - APPROVED WITH COMMENTS",
+      "s": "COMPLETED",
       "id": "4b34395e-c821-4e17-870b-211c3a8530a0",
       "history": [
         {
@@ -2506,10 +2516,20 @@
           "status": "CODE B - APPROVED WITH COMMENTS",
           "who": "DC",
           "previousStatus": "SUBMITTED - WAITING RESPONSE"
+        },
+        {
+          "id": "487b86a7-d28d-4058-b4b3-9b76c8c799c9",
+          "kind": "status",
+          "at": "2026-12-31",
+          "recordedAt": "2026-12-31T11:20:07.044Z",
+          "rev": "A",
+          "status": "COMPLETED",
+          "who": "DC",
+          "previousStatus": "CODE B - APPROVED WITH COMMENTS"
         }
       ],
       "submittedDate": "2026-12-27",
-      "responseDate": "2026-12-30",
+      "responseDate": "2026-12-31",
       "everSubmitted": true
     },
     {
